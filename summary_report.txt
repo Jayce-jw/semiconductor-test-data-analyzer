@@ -1,0 +1,19 @@
+Semiconductor Test Data Analysis Report
+
+Total tests analyzed: 2400
+Pass count: 2140
+Fail count: 260
+Overall yield: 89.17%
+
+Top failure bins:
+           Failure_Bin  Fail_Count
+Frequency_Out_Of_Range          68
+               Leakage          66
+          High_Current          63
+  Voltage_Out_Of_Range          63
+
+Output files:
+- outputs/yield_summary.csv
+- outputs/failure_bin_summary.csv
+- outputs/yield_by_lot.png
+- outputs/failure_pareto.png
